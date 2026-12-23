@@ -89,7 +89,7 @@ App Store listing copy and metadata are kept as dated snapshots in `App_Store_In
 
 - **App Store name:** Dot Dash Arcade — *Pure Focus. Pure Fun.* (Games › Casual, Age 4+)
 - **Support URL:** [Google support form](https://docs.google.com/forms/d/e/1FAIpQLSc363RKRky1eFwkpDa4Eu2jDMwhBiBsOTacm03HsBZbZKctYQ/viewform?usp=dialog) (also opened by the in-app Support button)
-- **Privacy Policy URL:** [Google Drive folder](https://drive.google.com/drive/u/0/folders/1C8FPoMXLpXEHZUfzMExzftD3FauxDxUS)
+- **Privacy Policy URL:** [Dot Dash Arcade Privacy Policy](https://ronankenkare.com/apps/dot-dash-arcade/privacy)
 - **App Privacy:** Data Not Collected
 
 When the listing changes, add a new `vYYYY.MM.DD/` folder with its `vYYYY.MM.DD.md` snapshot (and any screenshots) rather than editing an older one.
